@@ -1,2 +1,13 @@
 # Career_coach
 Career coach AI assistant from IBM 
+
+pip install virtualenv 
+virtualenv my_env # create a virtual environment named my_env
+source my_env/bin/activate # activate my_env
+
+# installing necessary pacakges in my_env
+python3.11 -m pip install gradio==5.12.0 
+python3.11 -m pip install ibm_watsonx_ai==1.1.20
+python3.11 -m pip install email-validator==2.1.1 
+python3.11 -m pip install numpy==1.26.4 
+python3.11 -m pip install pandas==2.1.4
